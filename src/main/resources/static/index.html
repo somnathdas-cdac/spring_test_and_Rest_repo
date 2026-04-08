@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>User Registration</title>
+<script >
+async function submitData() {
+    const userData = {
+        name: document.getElementById('name').value,
+        email: document.getElementById('email').value,
+        phone: document.getElementById('phone').value,
+        address: document.getElementById('address').value,
+        occupation: document.getElementById('occupation').value
+    };
+
+    const response = await fetch('/api/users/submit', {
+        method: 'POST',
+        headers: {
+            'Content-Type': 'application/json'
+        },
+        body: JSON.stringify(userData)
+    });
+
+    if (response.ok) {
+        alert('Data submitted successfully!');
+    }
+}
+/************************************/
+// Your existing submitData() function remains the same...
+// Just add this inside it after the alert('Data submitted successfully!'):
+// fetchUsers(); 
+
+async function fetchUsers() {
+    const response = await fetch('/api/users/all');
+    const users = await response.json();
+
+    const tableBody = document.getElementById('userTableBody');
+    const tableContainer = document.getElementById('tableContainer');
+    tableBody.innerHTML = ''; // Clear old data
+
+    users.forEach(user => {
+        const row = `<tr>
+            <td>${user.name}</td>
+            <td>${user.email}</td>
+            <td>${user.phone}</td>
+            <td>${user.address}</td>
+            <td>${user.occupation}</td>
+        </tr>`;
+        tableBody.innerHTML += row;
+    });
+    
+ // 5. CRITICAL: Show the table container now that data is ready
+    tableContainer.style.display = 'block';
+}
+
+// Optional: Load data automatically when the page opens
+//window.onload = fetchUsers;// it has inactivated
+</script>
+
+
+
+
+
+
+
+
+</script>
+</head>
+<body>
+
+    <h2>Submit User Details</h2>
+    
+    <!-- Each ID matches the JavaScript userData keys -->
+    <div id="userForm">
+        <div>
+            <label>Full Name:</label><br>
+            <input type="text" id="name" placeholder="Enter name" required>
+        </div><br>
+
+        <div>
+            <label>Email Address:</label><br>
+            <input type="email" id="email" placeholder="Enter email" required>
+        </div><br>
+
+        <div>
+            <label>Phone Number:</label><br>
+            <input type="tel" id="phone" placeholder="Enter phone" required>
+        </div><br>
+
+        <div>
+            <label>Home Address:</label><br>
+            <input type="text" id="address" placeholder="Enter address" required>
+        </div><br>
+
+        <div>
+            <label>Occupation:</label><br>
+            <input type="text" id="occupation" placeholder="Enter occupation" required>
+        </div><br>
+
+        <!-- Button triggers the JavaScript function -->
+        <button type="button" onclick="submitData()">Submit to Database</button>
+    </div>
+
+    <!-- Include your script here or in an external file -->
+   <!--  <script src="app.js"></script>-->
+   
+  
+   <h2>User List</h2>
+<button type="button" onclick="fetchUsers()">Refresh Table</button>
+ <div id="tableContainer" style="display:none; margin-top: 20px;">
+<table border="1" id="userTable" style="margin-top: 10px; width: 100%;">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Phone</th>
+            <th>Address</th>
+            <th>Occupation</th>
+        </tr>
+    </thead>
+    <tbody id="userTableBody">
+        <!-- Data will appear here -->
+    </tbody>
+</table>
+</div>
+   
+   
+   
+   
+   
+   
+
+</body>
+</html>
