@@ -1,0 +1,186 @@
+2026-08-27T00:09:03.975+05:30  INFO 21956 --- [demoWithRestAPIAndJS] [RMI TCP Connection(27)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2026-08-27T00:09:03.990+05:30  INFO 21956 --- [demoWithRestAPIAndJS] [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] o.s.a.r.l.SimpleMessageListenerContainer : Waiting for workers to finish.
+2026-08-27T00:09:04.836+05:30  INFO 21956 --- [demoWithRestAPIAndJS] [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] o.s.a.r.l.SimpleMessageListenerContainer : Successfully waited for workers to finish.
+2026-08-27T00:09:04.841+05:30  INFO 21956 --- [demoWithRestAPIAndJS] [RMI TCP Connection(27)-127.0.0.1] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-08-27T00:09:04.854+05:30  INFO 21956 --- [demoWithRestAPIAndJS] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-08-27T00:09:04.864+05:30  INFO 21956 --- [demoWithRestAPIAndJS] [RMI TCP Connection(27)-127.0.0.1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-08-27T00:09:04.866+05:30  INFO 21956 --- [demoWithRestAPIAndJS] [RMI TCP Connection(27)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-08-27T00:09:04.871+05:30  INFO 21956 --- [demoWithRestAPIAndJS] [RMI TCP Connection(27)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-08-27T00:09:06.231+05:30  INFO 6224 --- [demoWithRestAPIAndJS] [main] c.e.d.DemoWithRestApiAndJsApplication    : Starting DemoWithRestApiAndJsApplication using Java 25.0.2 with PID 6224 (D:\SpringInitializr\demoWithRestAPIAndJS\demoWithRestAPIAndJS\target\classes started by SOMENATH in D:\SpringInitializr\demoWithRestAPIAndJS\demoWithRestAPIAndJS)
+2026-08-27T00:09:06.232+05:30  INFO 6224 --- [demoWithRestAPIAndJS] [main] c.e.d.DemoWithRestApiAndJsApplication    : No active profile set, falling back to 1 default profile: "default"
+2026-08-27T00:09:06.613+05:30  INFO 6224 --- [demoWithRestAPIAndJS] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-08-27T00:09:06.646+05:30  INFO 6224 --- [demoWithRestAPIAndJS] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 25 ms. Found 1 JPA repository interface.
+2026-08-27T00:09:06.916+05:30  INFO 6224 --- [demoWithRestAPIAndJS] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 9091 (http)
+2026-08-27T00:09:06.924+05:30  INFO 6224 --- [demoWithRestAPIAndJS] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-08-27T00:09:06.924+05:30  INFO 6224 --- [demoWithRestAPIAndJS] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.20]
+2026-08-27T00:09:06.958+05:30  INFO 6224 --- [demoWithRestAPIAndJS] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 683 ms
+2026-08-27T00:09:07.068+05:30  INFO 6224 --- [demoWithRestAPIAndJS] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-08-27T00:09:07.094+05:30  INFO 6224 --- [demoWithRestAPIAndJS] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.7.Final
+2026-08-27T00:09:07.334+05:30  INFO 6224 --- [demoWithRestAPIAndJS] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-08-27T00:09:07.353+05:30  INFO 6224 --- [demoWithRestAPIAndJS] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-08-27T00:09:07.579+05:30  INFO 6224 --- [demoWithRestAPIAndJS] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6fd97fd1
+2026-08-27T00:09:07.581+05:30  INFO 6224 --- [demoWithRestAPIAndJS] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-08-27T00:09:07.633+05:30  WARN 6224 --- [demoWithRestAPIAndJS] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-08-27T00:09:07.650+05:30  INFO 6224 --- [demoWithRestAPIAndJS] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/springDb]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.45
+	Default catalog/schema: springDb/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-08-27T00:09:08.106+05:30  INFO 6224 --- [demoWithRestAPIAndJS] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-08-27T00:09:08.137+05:30  INFO 6224 --- [demoWithRestAPIAndJS] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-08-27T00:09:08.268+05:30  INFO 6224 --- [demoWithRestAPIAndJS] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-08-27T00:09:08.339+05:30  WARN 6224 --- [demoWithRestAPIAndJS] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-08-27T00:09:08.351+05:30  INFO 6224 --- [demoWithRestAPIAndJS] [main] o.s.b.w.a.WelcomePageHandlerMapping      : Adding welcome page: class path resource [static/index.html]
+2026-08-27T00:09:08.604+05:30  INFO 6224 --- [demoWithRestAPIAndJS] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 9091 (http) with context path '/'
+2026-08-27T00:09:08.606+05:30  INFO 6224 --- [demoWithRestAPIAndJS] [main] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2026-08-27T00:09:08.647+05:30  INFO 6224 --- [demoWithRestAPIAndJS] [main] o.s.a.r.c.CachingConnectionFactory       : Created new connection: rabbitConnectionFactory#4b20a8e4:0/SimpleConnection@4adb2b87 [delegate=amqp://guest@127.0.0.1:5672/, localPort=61625]
+2026-08-27T00:09:08.650+05:30  INFO 6224 --- [demoWithRestAPIAndJS] [main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (demoQueue) durable:false, auto-delete:false, exclusive:false. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-08-27T00:09:08.688+05:30  INFO 6224 --- [demoWithRestAPIAndJS] [main] c.e.d.DemoWithRestApiAndJsApplication    : Started DemoWithRestApiAndJsApplication in 2.691 seconds (process running for 3.135)
+2026-08-27T00:09:08.691+05:30  INFO 6224 --- [demoWithRestAPIAndJS] [main] c.e.demoWithRestAPIAndJS.MessageSender   : Sending message asynchronously from Message Sender: Hello from Spring Boot and Docker!----1
+2026-08-27T00:09:08.702+05:30  INFO 6224 --- [demoWithRestAPIAndJS] [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-1] c.e.d.MessageReceiver                    : Received message asynchronously print from Message Receiver: Hello from Spring Boot and Docker!----1
+2026-08-27T00:09:19.211+05:30  INFO 6224 --- [demoWithRestAPIAndJS] [http-nio-9091-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-08-27T00:09:19.211+05:30  INFO 6224 --- [demoWithRestAPIAndJS] [http-nio-9091-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-08-27T00:09:19.211+05:30  INFO 6224 --- [demoWithRestAPIAndJS] [http-nio-9091-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2026-08-27T00:09:19.417+05:30 ERROR 6224 --- [demoWithRestAPIAndJS] [http-nio-9091-exec-2] c.e.d.GlobalExceptionHandler             : Unexpected runtime exception occurred: 
+
+org.springframework.web.servlet.resource.NoResourceFoundException: No static resource favicon.ico for request '/favicon.ico'.
+	at org.springframework.web.servlet.resource.ResourceHttpRequestHandler.handleRequest(ResourceHttpRequestHandler.java:527) ~[spring-webmvc-7.0.6.jar:7.0.6]
+	at org.springframework.web.servlet.mvc.HttpRequestHandlerAdapter.handle(HttpRequestHandlerAdapter.java:50) ~[spring-webmvc-7.0.6.jar:7.0.6]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963) ~[spring-webmvc-7.0.6.jar:7.0.6]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866) ~[spring-webmvc-7.0.6.jar:7.0.6]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000) ~[spring-webmvc-7.0.6.jar:7.0.6]
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:892) ~[spring-webmvc-7.0.6.jar:7.0.6]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622) ~[tomcat-embed-core-11.0.20.jar:6.1]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874) ~[spring-webmvc-7.0.6.jar:7.0.6]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710) ~[tomcat-embed-core-11.0.20.jar:6.1]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53) ~[tomcat-embed-websocket-11.0.20.jar:11.0.20]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-7.0.6.jar:7.0.6]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.6.jar:7.0.6]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-7.0.6.jar:7.0.6]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.6.jar:7.0.6]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199) ~[spring-web-7.0.6.jar:7.0.6]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.6.jar:7.0.6]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1779) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at java.base/java.lang.Thread.run(Thread.java:1474) ~[na:na]
+
+2026-08-27T00:09:54.244+05:30  INFO 6224 --- [demoWithRestAPIAndJS] [task-1] c.e.demoWithRestAPIAndJS.EmailService    : Sending Email asynchronously Sending work started here:: task-1
+2026-08-27T00:09:57.251+05:30  INFO 6224 --- [demoWithRestAPIAndJS] [task-1] c.e.demoWithRestAPIAndJS.EmailService    : Sending Email asynchronously from  email Message Sender:: Suryankadas2015@gmail.com
+2026-08-27T00:12:09.503+05:30  INFO 6224 --- [demoWithRestAPIAndJS] [RMI TCP Connection(12)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2026-08-27T00:12:09.513+05:30  INFO 6224 --- [demoWithRestAPIAndJS] [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] o.s.a.r.l.SimpleMessageListenerContainer : Waiting for workers to finish.
+2026-08-27T00:12:10.234+05:30  INFO 6224 --- [demoWithRestAPIAndJS] [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] o.s.a.r.l.SimpleMessageListenerContainer : Successfully waited for workers to finish.
+2026-08-27T00:12:10.238+05:30  INFO 6224 --- [demoWithRestAPIAndJS] [RMI TCP Connection(12)-127.0.0.1] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-08-27T00:12:10.250+05:30  INFO 6224 --- [demoWithRestAPIAndJS] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-08-27T00:12:10.259+05:30  INFO 6224 --- [demoWithRestAPIAndJS] [RMI TCP Connection(12)-127.0.0.1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-08-27T00:12:10.262+05:30  INFO 6224 --- [demoWithRestAPIAndJS] [RMI TCP Connection(12)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-08-27T00:12:10.268+05:30  INFO 6224 --- [demoWithRestAPIAndJS] [RMI TCP Connection(12)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-08-27T00:12:11.558+05:30  INFO 13444 --- [demoWithRestAPIAndJS] [main] c.e.d.DemoWithRestApiAndJsApplication    : Starting DemoWithRestApiAndJsApplication using Java 25.0.2 with PID 13444 (D:\SpringInitializr\demoWithRestAPIAndJS\demoWithRestAPIAndJS\target\classes started by SOMENATH in D:\SpringInitializr\demoWithRestAPIAndJS\demoWithRestAPIAndJS)
+2026-08-27T00:12:11.562+05:30  INFO 13444 --- [demoWithRestAPIAndJS] [main] c.e.d.DemoWithRestApiAndJsApplication    : No active profile set, falling back to 1 default profile: "default"
+2026-08-27T00:12:11.942+05:30  INFO 13444 --- [demoWithRestAPIAndJS] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-08-27T00:12:11.972+05:30  INFO 13444 --- [demoWithRestAPIAndJS] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 23 ms. Found 1 JPA repository interface.
+2026-08-27T00:12:12.234+05:30  INFO 13444 --- [demoWithRestAPIAndJS] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 9091 (http)
+2026-08-27T00:12:12.248+05:30  INFO 13444 --- [demoWithRestAPIAndJS] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-08-27T00:12:12.248+05:30  INFO 13444 --- [demoWithRestAPIAndJS] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.20]
+2026-08-27T00:12:12.285+05:30  INFO 13444 --- [demoWithRestAPIAndJS] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 686 ms
+2026-08-27T00:12:12.382+05:30  INFO 13444 --- [demoWithRestAPIAndJS] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-08-27T00:12:12.407+05:30  INFO 13444 --- [demoWithRestAPIAndJS] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.7.Final
+2026-08-27T00:12:12.658+05:30  INFO 13444 --- [demoWithRestAPIAndJS] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-08-27T00:12:12.677+05:30  INFO 13444 --- [demoWithRestAPIAndJS] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-08-27T00:12:12.891+05:30  INFO 13444 --- [demoWithRestAPIAndJS] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3bb4c2b2
+2026-08-27T00:12:12.892+05:30  INFO 13444 --- [demoWithRestAPIAndJS] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-08-27T00:12:12.924+05:30  WARN 13444 --- [demoWithRestAPIAndJS] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-08-27T00:12:12.936+05:30  INFO 13444 --- [demoWithRestAPIAndJS] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/springDb]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.45
+	Default catalog/schema: springDb/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-08-27T00:12:13.386+05:30  INFO 13444 --- [demoWithRestAPIAndJS] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-08-27T00:12:13.421+05:30  INFO 13444 --- [demoWithRestAPIAndJS] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-08-27T00:12:13.550+05:30  INFO 13444 --- [demoWithRestAPIAndJS] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-08-27T00:12:13.626+05:30  WARN 13444 --- [demoWithRestAPIAndJS] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-08-27T00:12:13.637+05:30  INFO 13444 --- [demoWithRestAPIAndJS] [main] o.s.b.w.a.WelcomePageHandlerMapping      : Adding welcome page: class path resource [static/index.html]
+2026-08-27T00:12:13.930+05:30  INFO 13444 --- [demoWithRestAPIAndJS] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 9091 (http) with context path '/'
+2026-08-27T00:12:13.932+05:30  INFO 13444 --- [demoWithRestAPIAndJS] [main] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2026-08-27T00:12:13.964+05:30  INFO 13444 --- [demoWithRestAPIAndJS] [main] o.s.a.r.c.CachingConnectionFactory       : Created new connection: rabbitConnectionFactory#1a4564a2:0/SimpleConnection@77fa2dcc [delegate=amqp://guest@127.0.0.1:5672/, localPort=65500]
+2026-08-27T00:12:13.967+05:30  INFO 13444 --- [demoWithRestAPIAndJS] [main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (demoQueue) durable:false, auto-delete:false, exclusive:false. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-08-27T00:12:14.004+05:30  INFO 13444 --- [demoWithRestAPIAndJS] [main] c.e.d.DemoWithRestApiAndJsApplication    : Started DemoWithRestApiAndJsApplication in 2.684 seconds (process running for 3.099)
+2026-08-27T00:12:14.007+05:30  INFO 13444 --- [demoWithRestAPIAndJS] [main] c.e.demoWithRestAPIAndJS.MessageSender   : Sending message asynchronously from Message Sender: Hello from Spring Boot and Docker!----1
+2026-08-27T00:12:14.020+05:30  INFO 13444 --- [demoWithRestAPIAndJS] [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-1] c.e.d.MessageReceiver                    : Received message asynchronously print from Message Receiver: Hello from Spring Boot and Docker!----1
+2026-08-27T00:12:21.380+05:30  INFO 13444 --- [demoWithRestAPIAndJS] [http-nio-9091-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-08-27T00:12:21.380+05:30  INFO 13444 --- [demoWithRestAPIAndJS] [http-nio-9091-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-08-27T00:12:21.380+05:30  INFO 13444 --- [demoWithRestAPIAndJS] [http-nio-9091-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2026-08-27T00:12:21.613+05:30 ERROR 13444 --- [demoWithRestAPIAndJS] [http-nio-9091-exec-4] c.e.d.GlobalExceptionHandler             : Unexpected runtime exception occurred: 
+
+org.springframework.web.servlet.resource.NoResourceFoundException: No static resource favicon.ico for request '/favicon.ico'.
+	at org.springframework.web.servlet.resource.ResourceHttpRequestHandler.handleRequest(ResourceHttpRequestHandler.java:527) ~[spring-webmvc-7.0.6.jar:7.0.6]
+	at org.springframework.web.servlet.mvc.HttpRequestHandlerAdapter.handle(HttpRequestHandlerAdapter.java:50) ~[spring-webmvc-7.0.6.jar:7.0.6]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963) ~[spring-webmvc-7.0.6.jar:7.0.6]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866) ~[spring-webmvc-7.0.6.jar:7.0.6]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000) ~[spring-webmvc-7.0.6.jar:7.0.6]
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:892) ~[spring-webmvc-7.0.6.jar:7.0.6]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622) ~[tomcat-embed-core-11.0.20.jar:6.1]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874) ~[spring-webmvc-7.0.6.jar:7.0.6]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710) ~[tomcat-embed-core-11.0.20.jar:6.1]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53) ~[tomcat-embed-websocket-11.0.20.jar:11.0.20]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-7.0.6.jar:7.0.6]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.6.jar:7.0.6]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-7.0.6.jar:7.0.6]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.6.jar:7.0.6]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199) ~[spring-web-7.0.6.jar:7.0.6]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.6.jar:7.0.6]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1779) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at java.base/java.lang.Thread.run(Thread.java:1474) ~[na:na]
+
+2026-08-27T00:12:49.167+05:30  INFO 13444 --- [demoWithRestAPIAndJS] [task-1] c.e.demoWithRestAPIAndJS.EmailService    : Sending Email asynchronously Sending work started here:: task-1
+2026-08-27T00:12:53.174+05:30  INFO 13444 --- [demoWithRestAPIAndJS] [task-1] c.e.demoWithRestAPIAndJS.EmailService    : Sending Email asynchronously from  email Message Sender:: somnath020@gmail.com
